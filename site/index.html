@@ -377,146 +377,67 @@ html, body {
       color: #666;
     }
 
-    /* ======================================
-       HERO HEADER – IMAGE IA (SURCHARGE)
-    ====================================== */
-    header {
-      position: relative;
-      background-image:
-        linear-gradient(
-          rgba(5, 20, 45, 0.78),
-          rgba(5, 20, 45, 0.88)
-        ),
-        url("bande.jpg");
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
+    /* Accueil : composition éditoriale du cabinet */
+    :root {
+      --mym-paper: #f7f5ef;
+      --mym-ink: #172f32;
+      --mym-muted: #455752;
+      --mym-line: #d7d9d0;
+      --mym-green: #224f48;
+      --mym-serif: Georgia, "Times New Roman", serif;
     }
-
-    /* Effet halo IA / intelligence */
-    header::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(
-          circle at 65% 40%,
-          rgba(0, 200, 255, 0.18),
-          transparent 60%
-        );
-      pointer-events: none;
-    }
-
-    /* Assure que le contenu reste au-dessus */
-    header h1,
-    header p,
-    header .cta-button {
-      position: relative;
-      z-index: 1;
-    }
-  
-    /* Accueil : hiérarchie visuelle du premier écran et des offres */
-    .mym-hero {
-      box-sizing: border-box;
-      isolation: isolate;
-      padding: 0 clamp(1.25rem, 5vw, 4rem);
-      text-align: left;
-      background-image: linear-gradient(105deg, #0b1c2d 15%, rgba(11,28,45,.95) 52%, rgba(20,41,71,.84)), url("bande.jpg");
-    }
-    .mym-hero::after {
-      z-index: -1;
-      background: radial-gradient(ellipse at 86% 30%, rgba(138,121,255,.26), transparent 49%);
-    }
+    body { background: #fff; color: var(--mym-ink); }
+    body h2 { font-family: var(--mym-serif); font-weight: 400; line-height: 1.18; }
+    footer { background: var(--mym-ink); }
+    .mym-hero { box-sizing: border-box; padding: 0 clamp(1.25rem, 5vw, 4rem); text-align: left; background: var(--mym-paper); color: var(--mym-ink); border-bottom: 1px solid var(--mym-line); }
     .mym-nav, .mym-hero-grid { max-width: 1160px; margin-inline: auto; }
-    .mym-nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: .75rem 1.5rem;
-      padding: 1.1rem 0;
-      border-bottom: 1px solid rgba(255,255,255,.18);
-    }
-    .mym-nav a { color: #e6ecff; text-decoration: none; }
+    .mym-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1.15rem 0; border-bottom: 1px solid var(--mym-line); }
+    .mym-nav a { color: var(--mym-ink); text-decoration: none; }
     .mym-nav a:hover, .mym-secondary:hover { text-decoration: underline; text-underline-offset: .25em; }
-    .mym-nav .mym-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: .65rem;
-      color: #fff;
-      font-weight: 750;
-      letter-spacing: -.025em;
-    }
-    .mym-mark { display: inline-flex; gap: 3px; align-items: flex-end; justify-content: center; padding: 8px; border-radius: 9px; background: #d7ceff; }
-    .mym-mark i { width: 3px; height: 7px; background: #32217a; border-radius: 2px; }
-    .mym-mark i:nth-child(2) { height: 10px; }
-    .mym-mark i:nth-child(3) { height: 14px; }
-    .mym-nav-links { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-size: .9rem; }
-    .mym-hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.3fr) minmax(0, .85fr);
-      align-items: center;
-      gap: clamp(2.2rem, 5vw, 5.2rem);
-      padding-block: clamp(3rem, 7vw, 6rem);
-    }
-    .mym-kicker {
-      margin: 0 0 .85rem;
-      color: #c9bcff;
-      font-weight: 700;
-      font-size: .83rem;
-      letter-spacing: .045em;
-    }
-    .mym-hero h1 {
-      max-width: 15ch;
-      margin: 0;
-      color: #fff;
-      font-size: clamp(2.35rem, 5.7vw, 4.7rem);
-      line-height: 1.04;
-      letter-spacing: -.055em;
-      text-wrap: balance;
-    }
-    .mym-summary {
-      max-width: 51ch;
-      margin: 1.35rem 0 0;
-      color: #e0e8f8;
-      font-size: clamp(1.03rem, 1.65vw, 1.2rem);
-      line-height: 1.6;
-    }
-    .mym-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; margin-top: 1.55rem; }
-    .mym-primary, .mym-secondary { box-sizing: border-box; display: inline-flex; align-items: center; gap: .6rem; min-height: 48px; font-size: .98rem; font-weight: 700; }
-    .mym-primary { padding: .7rem 1.15rem; background: #d7ceff; color: #211346; border-radius: .7rem; text-decoration: none; }
-    .mym-primary:hover { background: #eee9ff; }
-    .mym-secondary { color: #e4e9fa; }
-    .mym-note { margin: .75rem 0 0; color: #c5cfe4; font-size: .87rem; }
-    .mym-hero a:focus-visible { outline: 3px solid #65e9db; outline-offset: 4px; }
-    .mym-example {
-      background: #fbfaff;
-      color: #0b1c2d;
-      border-radius: 1.1rem;
-      padding: clamp(1.25rem, 3vw, 2rem);
-      box-shadow: 0 1.25rem 3rem rgba(0,0,0,.24);
-      border: 1px solid rgba(223,217,249,.95);
-    }
-    .mym-example-label { display: flex; gap: .48rem; align-items: center; color: #4936a2; font-weight: 750; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; }
-    .mym-example-label span { width: .5rem; height: .5rem; border-radius: 50%; background: #6c5ce7; }
-    .mym-example h2 { margin: .5rem 0 .8rem; font-size: clamp(1.35rem, 2vw, 1.7rem); letter-spacing: -.035em; line-height: 1.2; }
-    .mym-example ol { padding: 0; margin: 0; list-style: none; }
-    .mym-example li { display: grid; grid-template-columns: 2rem 1fr; gap: .75rem; align-items: start; padding: .8rem 0; border-top: 1px solid #e6e2f2; line-height: 1.4; }
-    .mym-example li:last-child { padding-bottom: 0; }
-    .mym-example li > span { display: grid; place-items: center; height: 2rem; background: #eae5ff; border-radius: .5rem; color: #4936a2; font-size: .75rem; font-weight: 800; }
-    .mym-example small { display: block; color: #43506b; margin-top: .15rem; }
-    #modules h2 { text-align: center; margin-top: 0; color: #0b1c2d; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.035em; line-height: 1.2; }
-    #modules .feature:first-child { border: 1px solid #c8bafe; border-top: 4px solid #6c5ce7; }
+    .mym-brand { font-family: var(--mym-serif); font-size: 1.45rem; line-height: 1.2; }
+    .mym-nav-links { display: flex; flex-wrap: wrap; gap: .45rem 1.35rem; font-size: .92rem; }
+    .mym-hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .85fr); align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(3rem, 6.5vw, 5.5rem); }
+    .mym-kicker { margin: 0 0 .9rem; color: var(--mym-green); font-size: .86rem; font-weight: 650; }
+    .mym-hero h1 { font-family: var(--mym-serif); max-width: 18ch; margin: 0; color: var(--mym-ink); font-size: clamp(2.4rem, 5.2vw, 4.65rem); font-weight: 400; line-height: 1.07; letter-spacing: -.032em; }
+    .mym-summary { max-width: 53ch; margin: 1.15rem 0 0; color: var(--mym-muted); font-size: 1.09rem; line-height: 1.65; }
+    .mym-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.25rem; margin-top: 1.4rem; }
+    .mym-primary, .mym-secondary { box-sizing: border-box; display: inline-flex; align-items: center; min-height: 48px; font-size: .96rem; font-weight: 650; }
+    .mym-primary { padding: .7rem 1.15rem; background: var(--mym-green); color: #fff; border-radius: 4px; text-decoration: none; }
+    .mym-primary:hover { background: #173a35; }
+    .mym-secondary { color: var(--mym-green); text-underline-offset: .23em; }
+    .mym-note { margin: .55rem 0 0; color: var(--mym-muted); font-size: .86rem; }
+    a:focus-visible { outline: 2px solid #386e62; outline-offset: 4px; }
+    .mym-example { border-top: 2px solid var(--mym-green); padding: 1.15rem 0 0; }
+    .mym-example-label { color: var(--mym-green); font-weight: 650; font-size: .82rem; }
+    .mym-example h2 { margin: .5rem 0 .75rem; font-size: clamp(1.35rem, 2.5vw, 1.8rem); }
+    .mym-example ol { padding-left: 1.3rem; margin: 0; }
+    .mym-example li { padding: .65rem 0; border-bottom: 1px solid var(--mym-line); line-height: 1.45; }
+    .mym-example li::marker { color: var(--mym-green); }
+    .mym-example small { display: block; color: var(--mym-muted); margin-top: .13rem; }
+    #modules { max-width: 1160px; padding-block: clamp(2.4rem, 5vw, 4.25rem); }
+    #modules h2 { margin: 0 0 .45rem; font-size: clamp(1.85rem, 4vw, 2.65rem); }
+    .mym-expertise-intro { margin: 0 0 1.8rem; color: var(--mym-muted); }
+    #modules .feature { border-top: 1px solid var(--mym-line); border-radius: 0; background: transparent; padding: 1.1rem 0 0; box-shadow: none; transition: none; }
+    #modules .feature:hover { transform: none; }
+    #modules .feature strong { display: block; margin: 0 0 .45rem; font-size: 1.06rem; }
+    #expertise, #services-access { background: var(--mym-paper) !important; }
+    #expertise > div > div, #services-access > div > div:last-child, .testimonial-slide { border-radius: 4px !important; box-shadow: none !important; border: 1px solid var(--mym-line); }
+    .cta-button, #services-access a, #prendre-rendez-vous a, #scrollCTA, .popup-button { border-radius: 4px !important; background: var(--mym-green) !important; color: #fff !important; box-shadow: none !important; }
+    .cta-button:hover, #scrollCTA:hover { transform: none; }
+    #prendre-rendez-vous { background: var(--mym-ink) !important; }
+    #prendre-rendez-vous a { background: var(--mym-paper) !important; color: var(--mym-ink) !important; }
+    #prendre-rendez-vous a:focus-visible { outline-color: #fff; }
+    .test-popup { border-radius: 4px; }
     @media (max-width: 800px) {
-      .mym-hero-grid { grid-template-columns: 1fr; padding-block: 2.8rem; }
+      .mym-hero-grid { grid-template-columns: 1fr; gap: 1.9rem; padding-block: 2.6rem; }
       .mym-intro, .mym-example { max-width: 40rem; }
+      #modules .features { grid-template-columns: 1fr; gap: 1.15rem; }
     }
     @media (max-width: 420px) {
-      .mym-actions { align-items: stretch; flex-direction: column; }
+      .mym-actions { align-items: flex-start; flex-direction: column; }
       .mym-primary { justify-content: center; }
-      .mym-secondary { align-self: flex-start; }
+      #modules { padding-inline: 1.25rem; }
     }
-
   </style>
 
   <script defer src="/_vercel/insights/script.js"></script>
@@ -531,10 +452,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="mym-hero">
   <nav class="mym-nav" aria-label="Navigation principale">
-    <a class="mym-brand" href="./">
-      <span class="mym-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      Master Your Metrics
-    </a>
+    <a class="mym-brand" href="./">Master Your Metrics</a>
     <div class="mym-nav-links">
       <a href="#modules">Nos expertises</a>
       <a href="https://sprint-master.netlify.app">Espace client</a>
@@ -551,20 +469,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </p>
       <div class="mym-actions">
         <a class="mym-primary" href="https://calendar.app.google/4E79ZUbDgHx2AMGe6" target="_blank" rel="noopener">
-          Réserver un échange de 30&nbsp;min <span aria-hidden="true">↗</span>
+          Réserver un échange de 30&nbsp;min 
         </a>
-        <a class="mym-secondary" href="diagnostics/esg.html">Faire l’auto-évaluation <span aria-hidden="true">→</span></a>
+        <a class="mym-secondary" href="diagnostics/esg.html">Faire l’auto-évaluation</a>
       </div>
       <p class="mym-note">Premier échange gratuit, sans engagement. Diagnostic facultatif.</p>
     </div>
 
     <div class="mym-example">
-      <div class="mym-example-label"><span aria-hidden="true"></span> Exemple de livrable</div>
+      <div class="mym-example-label">Exemple de livrable</div>
       <h2>Un plan de revue de vos dossiers</h2>
       <ol>
-        <li><span aria-hidden="true">01</span><div><strong>Pièces manquantes</strong><small>Ce qu’il reste à collecter, dossier par dossier.</small></div></li>
-        <li><span aria-hidden="true">02</span><div><strong>Ordre de traitement</strong><small>Les dossiers à revoir en premier selon leur risque.</small></div></li>
-        <li><span aria-hidden="true">03</span><div><strong>Suivi des actions</strong><small>La prochaine étape et la trace des décisions.</small></div></li>
+        <li><div><strong>Pièces manquantes</strong><small>Ce qu’il reste à collecter, dossier par dossier.</small></div></li>
+        <li><div><strong>Ordre de traitement</strong><small>Les dossiers à revoir en premier selon leur risque.</small></div></li>
+        <li><div><strong>Suivi des actions</strong><small>La prochaine étape et la trace des décisions.</small></div></li>
       </ol>
     </div>
   </div>
@@ -572,7 +490,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="modules">
   <h2>Nos 3 pôles d’accompagnement</h2>
 
-  <p style="max-width:850px;margin:0 auto 35px auto;text-align:center;font-size:1.05em;">
+  <p class="mym-expertise-intro">
     Master Your Metrics structure son accompagnement autour de trois pôles complémentaires :
     conformité, durabilité et optimisation opérationnelle.
   </p>
@@ -580,19 +498,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="features">
 
     <div class="feature">
-      🔐 <strong>AML / KYC</strong><br>
+      <strong>AML / KYC</strong>
       Structuration des dossiers clients, scoring de risque, KYC, KYT,
       traçabilité des décisions et dispositif défendable en cas de contrôle.
     </div>
 
     <div class="feature">
-      🌱 <strong>ESG</strong><br>
+      <strong>ESG</strong>
       Structuration ESG pragmatique, réponses aux attentes clients,
       banques et partenaires, et préparation progressive aux exigences durables.
     </div>
 
     <div class="feature">
-      🚀 <strong>Business Optimization</strong><br>
+      <strong>Business Optimization</strong>
       Digitalisation, cybersécurité, pilotage financier, ratios, tableaux de bord
       et amélioration des processus internes.
     </div>
@@ -615,7 +533,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;max-width:1100px;margin:auto;">
     <div style="background:white;padding:30px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
-      <h3>🎓 Certifications internationales</h3>
+      <h3>Certifications internationales</h3>
       <p>
         Expertise inspirée des standards <strong>CESGA (ESG & finance durable)</strong>, <strong>ORM (Operational Risk Management)</strong>,
         <strong>PECB</strong>, <strong>Compliance Expert – FSMA</strong>,
@@ -624,7 +542,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div style="background:white;padding:30px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
-      <h3>🏦 Expérience bancaire & réglementaire</h3>
+      <h3>Expérience bancaire & réglementaire</h3>
       <p>
         Compréhension concrète des attentes des banques,
         partenaires financiers et autorités en Belgique.
@@ -632,7 +550,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div style="background:white;padding:30px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
-      <h3>📊 Approche orientée pilotage</h3>
+      <h3>Approche orientée pilotage</h3>
       <p>
         Pas de jargon inutile : des diagnostics conçus pour
         <strong>décider, prioriser et agir</strong>, avec une lecture claire par un consultant ou une consultante.
@@ -663,10 +581,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </p>
 
       <ul style="line-height:1.9;margin-bottom:30px;">
-        <li>✔️ Corriger rapidement les écarts critiques identifiés</li>
-        <li>✔️ Mettre en place des éléments concrets et documentés</li>
-        <li>✔️ Produire des livrables exploitables (policies, plans, preuves)</li>
-        <li>✔️ Renforcer la crédibilité auprès des banques et partenaires</li>
+        <li>Corriger rapidement les écarts critiques identifiés</li>
+        <li>Mettre en place des éléments concrets et documentés</li>
+        <li>Produire des livrables exploitables (policies, plans, preuves)</li>
+        <li>Renforcer la crédibilité auprès des banques et partenaires</li>
       </ul>
 
       <a href="services.html"
@@ -685,7 +603,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
          onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 14px 36px rgba(108,92,231,0.45)'"
          onmouseout="this.style.transform='none';this.style.boxShadow='0 10px 26px rgba(108,92,231,0.35)'"
       >
-        🚀 Découvrir nos services & sprints
+        Découvrir nos services & sprints
       </a>
     </div>
 
@@ -701,21 +619,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </h3>
 
       <div style="margin-bottom:18px;">
-        <strong>1️⃣ Diagnostic structuré</strong>
+        <strong>Diagnostic structuré</strong>
         <p style="margin:6px 0 0 0;font-size:0.95em;color:#555;">
           Évaluation objective de votre situation réelle.
         </p>
       </div>
 
       <div style="margin-bottom:18px;">
-        <strong>2️⃣ Lecture stratégique</strong>
+        <strong>Lecture stratégique</strong>
         <p style="margin:6px 0 0 0;font-size:0.95em;color:#555;">
           Identification des priorités et des leviers à impact rapide.
         </p>
       </div>
 
       <div>
-        <strong>3️⃣ Sprint d’actions</strong>
+        <strong>Sprint d’actions</strong>
         <p style="margin:6px 0 0 0;font-size:0.95em;color:#555;">
           Mise en œuvre concrète, mesurable et documentée.
         </p>
@@ -725,12 +643,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
-  <a href="diagnostics/esg.html" class="cta-button">🚀 Commencer l'auto-évaluation</a>
+  <a href="diagnostics/esg.html" class="cta-button">Commencer l'auto-évaluation</a>
 
 <a href="https://sprint-master.netlify.app"
    class="cta-button"
    style="background:linear-gradient(135deg,#001f3f,#003a70);">
-   🔐 Espace client
+   Espace client
 </a>
 </div>
 
@@ -756,7 +674,7 @@ style="
 
 
     <h2 style="font-size: 2.6em; margin-bottom: 20px;">
-      🎯 Passez du diagnostic à l’action
+      Passez du diagnostic à l’action
     </h2>
 
 
@@ -770,7 +688,6 @@ style="
     ">
 
       <div style="max-width: 220px;">
-        <div style="font-size: 2.2em;">📊</div>
         <strong>Lecture de vos scores</strong>
         <p style="font-size: 0.95em; opacity: 0.9;">
           ESG, AML, digital, cyber, crédit
@@ -778,7 +695,6 @@ style="
       </div>
 
       <div style="max-width: 220px;">
-        <div style="font-size: 2.2em;">⚠️</div>
         <strong>Points critiques</strong>
         <p style="font-size: 0.95em; opacity: 0.9;">
           Risques et écarts prioritaires
@@ -786,7 +702,6 @@ style="
       </div>
 
       <div style="max-width: 220px;">
-        <div style="font-size: 2.2em;">🧭</div>
         <strong>Plan d'actions</strong>
         <p style="font-size: 0.95em; opacity: 0.9;">
           Actions concrètes et réalistes
@@ -813,19 +728,19 @@ style="
    onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 14px 36px rgba(0,0,0,0.35)'"
    onmouseout="this.style.transform='none';this.style.boxShadow='0 10px 28px rgba(0,0,0,0.25)'"
 >
-📅 Réserver mon entretien gratuit (30 min)
+Réserver mon entretien gratuit (30 min)
 </a>
 
     <p style="margin-top: 18px; font-size: 0.9em; opacity: 0.85;">
-      ✔ Sans engagement &nbsp; • &nbsp;
-      ✔ Échange confidentiel &nbsp; • &nbsp;
-      ✔ Créneaux limités
+      Sans engagement &nbsp; • &nbsp;
+      Échange confidentiel &nbsp; • &nbsp;
+      Créneaux limités
     </p>
 
   </div>
 </section>
 <section id="temoignages">
-  <h2>🎤 Ils témoignent</h2>
+  <h2>Ils témoignent</h2>
 
   <div class="testimonial-carousel">
     <div class="testimonial-slide active">
@@ -872,18 +787,18 @@ style="
 
   <div style="margin-top:35px; display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
     <a href="contact.html" class="cta-button">
-      💬 Contact & FAQ
+      Contact & FAQ
     </a>
 
     <a href="mailto:contact@masteryourmetrics.be"
        class="cta-button"
        style="background:linear-gradient(135deg,#28a745,#1e7e34);">
-      📩 Contact direct
+      Contact direct
     </a>
   </div>
 
   <p style="font-size:0.9em; color:#666; margin-top:22px;">
-    ✔ Réponse humaine &nbsp;•&nbsp; ✔ Sans engagement &nbsp;•&nbsp; ✔ Orientation concrète
+    Réponse humaine &nbsp;•&nbsp; Sans engagement &nbsp;•&nbsp; Orientation concrète
   </p>
 </section>
 
@@ -893,7 +808,7 @@ style="
   </p>
 </footer>
 
-<a id="scrollCTA" href="diagnostics/esg.html">🚀 Faites le test</a>
+<a id="scrollCTA" href="diagnostics/esg.html">Faites le test</a>
 
 <script>
   const scrollCTA = document.getElementById('scrollCTA');
@@ -917,8 +832,8 @@ style="
 </script>
 
 <div id="test-popup" class="test-popup">
-  <p>📊 Besoin d’un coup de pouce pour structurer votre démarche ?</p>
-  <a href="diagnostics/esg.html" class="popup-button">🚀 Lancer le diagnostic</a>
+  <p>Besoin d’un coup de pouce pour structurer votre démarche ?</p>
+  <a href="diagnostics/esg.html" class="popup-button">Lancer le diagnostic</a>
   <span id="popup-close" class="popup-close">&times;</span>
 </div>
 <script>
