@@ -500,7 +500,7 @@ html, body {
     .mym-example-label { display: flex; gap: .48rem; align-items: center; color: #4936a2; font-weight: 750; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; }
     .mym-example-label span { width: .5rem; height: .5rem; border-radius: 50%; background: #6c5ce7; }
     .mym-example h2 { margin: .5rem 0 .8rem; font-size: clamp(1.35rem, 2vw, 1.7rem); letter-spacing: -.035em; line-height: 1.2; }
-    .mym-example ol { padding: 0; margin: 0; list-style: none; }
+    .mym-example ul { padding: 0; margin: 0; list-style: none; }
     .mym-example li { display: grid; grid-template-columns: 2rem 1fr; gap: .75rem; align-items: start; padding: .8rem 0; border-top: 1px solid #e6e2f2; line-height: 1.4; }
     .mym-example li:last-child { padding-bottom: 0; }
     .mym-example li > span { display: grid; place-items: center; height: 2rem; background: #eae5ff; border-radius: .5rem; color: #4936a2; font-size: .75rem; font-weight: 800; }
@@ -515,6 +515,87 @@ html, body {
       .mym-actions { align-items: stretch; flex-direction: column; }
       .mym-primary { justify-content: center; }
       .mym-secondary { align-self: flex-start; }
+    }
+
+
+    /* Accueil MYM : conserver l’identité, réduire les effets décoratifs. */
+    :root {
+      --mym-navy: #0b1c2d;
+      --mym-primary: #5042a5;
+      --mym-line: #dce1ea;
+      --mym-surface: #f6f8fb;
+    }
+    body { background: #fff; }
+    footer { background: var(--mym-navy); }
+    .mym-hero {
+      background-image: linear-gradient(98deg, #0b1c2d 8%, rgba(11,28,45,.96) 55%, rgba(14,32,55,.88)), url("bande.jpg");
+    }
+    .mym-hero::after { content: none; }
+    .mym-nav { gap: .75rem 1.5rem; }
+    .mym-nav .mym-brand { font-size: 1.05rem; }
+    .mym-mark { background: #d7ceff; border-radius: 4px; }
+    .mym-hero-grid { align-items: start; gap: clamp(2rem, 6vw, 5.2rem); padding-block: clamp(2.9rem, 6.5vw, 5rem); }
+    .mym-kicker { font-weight: 600; letter-spacing: 0; color: #d8d0f9; }
+    .mym-hero h1 { max-width: 20ch; font-size: clamp(2.25rem, 4.65vw, 4.15rem); line-height: 1.1; letter-spacing: -.038em; text-wrap: initial; }
+    .mym-summary { font-size: 1.05rem; line-height: 1.65; }
+    .mym-primary { border-radius: 5px; }
+    .mym-secondary { color: #f0edff; text-underline-offset: .23em; }
+    .mym-example {
+      background: transparent;
+      color: #fff;
+      border: 0;
+      border-top: 1px solid #c9bcff;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 1.15rem 0 0;
+      margin-top: .75rem;
+    }
+    .mym-example-label { color: #d8d0f9; text-transform: none; letter-spacing: 0; font-size: .84rem; }
+    .mym-example h2 { font-size: clamp(1.3rem, 2.4vw, 1.55rem); letter-spacing: -.025em; }
+    .mym-example ul { padding-left: 1.35rem; list-style: decimal; }
+    .mym-example li { display: list-item; border-top: 1px solid rgba(220,228,245,.25); padding: .65rem 0; }
+    .mym-example li::marker { color: #d8d0f9; }
+    .mym-example small { color: #d7dfee; }
+    #modules { box-sizing: border-box; max-width: 1224px; padding-block: clamp(2.3rem, 5vw, 4rem); }
+    #modules h2 { text-align: left; margin-bottom: .45rem; }
+    .mym-module-intro { margin: 0 0 1.65rem; max-width: 72ch; color: #495567; }
+    #modules .feature, #modules .feature:first-child {
+      background: none;
+      border: 0;
+      border-top: 1px solid var(--mym-line);
+      border-radius: 0;
+      padding: 1.05rem 0 0;
+      box-shadow: none;
+      transition: none;
+      transform: none;
+    }
+    #modules .feature:first-child { border-top-color: var(--mym-primary); }
+    #modules .feature strong { display: block; margin: 0 0 .4rem; color: var(--mym-navy); }
+    #expertise > div > div, #services-access > div > div:last-child { border-radius: 6px !important; box-shadow: none !important; border: 1px solid var(--mym-line); }
+    .cta-button, #services-access a, #prendre-rendez-vous a {
+      box-sizing: border-box;
+      border-radius: 5px !important;
+      box-shadow: none !important;
+      background: var(--mym-primary) !important;
+    }
+    .cta-button:hover, #services-access a:hover, #prendre-rendez-vous a:hover { transform: none !important; text-decoration: underline; text-underline-offset: .24em; }
+    #prendre-rendez-vous { background: var(--mym-navy) !important; }
+    #prendre-rendez-vous a { background: #fff !important; color: var(--mym-navy) !important; }
+    .testimonial-carousel { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.4rem; max-width: none; text-align: left; margin-top: 1.6rem; }
+    .testimonial-slide, .testimonial-slide.active { display: block; padding: 1rem 0 0; border-top: 1px solid var(--mym-line); border-radius: 0; box-shadow: none; }
+    .testimonial-slide img { width: 48px; height: 48px; box-shadow: none; }
+    .testimonial-slide blockquote { margin-inline: 0; }
+    a:focus-visible { outline: 2px solid #6655c2; outline-offset: 4px; }
+    #prendre-rendez-vous a:focus-visible { outline-color: #fff; }
+    @media (max-width: 800px) {
+      .mym-hero-grid { gap: 1.7rem; }
+      #modules .features, .testimonial-carousel { grid-template-columns: 1fr; }
+      .mym-example { margin-top: 0; }
+    }
+    @media (max-width: 420px) {
+      .mym-nav { gap: .45rem .85rem; }
+      .mym-nav-links { column-gap: .85rem; }
+      .mym-actions { gap: .15rem; }
     }
 
   </style>
@@ -537,6 +618,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <div class="mym-nav-links">
       <a href="#modules">Nos expertises</a>
+      <a href="contact.html">Contact</a>
       <a href="https://sprint-master.netlify.app">Espace client</a>
     </div>
   </nav>
@@ -546,33 +628,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="mym-kicker">Conseil en Belgique · Fiduciaires et indépendants</p>
       <h1>Quels dossiers clients traiter en priorité&nbsp;?</h1>
       <p class="mym-summary">
-        Nous accompagnons les fiduciaires dans la mise à jour de leurs dossiers AML/KYC :
-        repérer les pièces manquantes, prioriser les situations à revoir et documenter les décisions.
+        Nous accompagnons les fiduciaires par sprints : nous cadrons une priorité AML/KYC avec votre équipe,
+        puis nous mettons en place les outils et procédures pour la traiter et en suivre l’avancement.
       </p>
       <div class="mym-actions">
         <a class="mym-primary" href="https://calendar.app.google/4E79ZUbDgHx2AMGe6" target="_blank" rel="noopener">
-          Réserver un échange de 30&nbsp;min <span aria-hidden="true">↗</span>
+          Réserver un échange de 30&nbsp;min
         </a>
-        <a class="mym-secondary" href="diagnostics/esg.html">Faire l’auto-évaluation <span aria-hidden="true">→</span></a>
+        <a class="mym-secondary" href="diagnostics/esg.html">Faire l’auto-évaluation</a>
       </div>
       <p class="mym-note">Premier échange gratuit, sans engagement. Diagnostic facultatif.</p>
     </div>
 
     <div class="mym-example">
-      <div class="mym-example-label"><span aria-hidden="true"></span> Exemple de livrable</div>
-      <h2>Un plan de revue de vos dossiers</h2>
-      <ol>
-        <li><span aria-hidden="true">01</span><div><strong>Pièces manquantes</strong><small>Ce qu’il reste à collecter, dossier par dossier.</small></div></li>
-        <li><span aria-hidden="true">02</span><div><strong>Ordre de traitement</strong><small>Les dossiers à revoir en premier selon leur risque.</small></div></li>
-        <li><span aria-hidden="true">03</span><div><strong>Suivi des actions</strong><small>La prochaine étape et la trace des décisions.</small></div></li>
-      </ol>
+      <div class="mym-example-label">Exemples de livrables</div>
+      <h2>Des outils que votre équipe peut utiliser</h2>
+      <ul>
+        <li><strong>Tableau de bord</strong><small>Suivre les dossiers, les écarts et les actions en cours.</small></li>
+        <li><strong>Outils de contrôle</strong><small>Vérifier les dossiers, consigner les écarts et garder une trace des contrôles.</small></li>
+        <li><strong>Politiques et procédures</strong><small>Définir les règles, les responsabilités et les étapes à suivre.</small></li>
+      </ul>
     </div>
   </div>
 </header>
 <section id="modules">
   <h2>Nos 3 pôles d’accompagnement</h2>
 
-  <p style="max-width:850px;margin:0 auto 35px auto;text-align:center;font-size:1.05em;">
+  <p class="mym-module-intro">
     Master Your Metrics structure son accompagnement autour de trois pôles complémentaires :
     conformité, durabilité et optimisation opérationnelle.
   </p>
@@ -580,19 +662,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="features">
 
     <div class="feature">
-      🔐 <strong>AML / KYC</strong><br>
+      <strong>AML / KYC</strong>
       Structuration des dossiers clients, scoring de risque, KYC, KYT,
       traçabilité des décisions et dispositif défendable en cas de contrôle.
     </div>
 
     <div class="feature">
-      🌱 <strong>ESG</strong><br>
+      <strong>ESG</strong>
       Structuration ESG pragmatique, réponses aux attentes clients,
       banques et partenaires, et préparation progressive aux exigences durables.
     </div>
 
     <div class="feature">
-      🚀 <strong>Business Optimization</strong><br>
+      <strong>Business Optimization</strong>
       Digitalisation, cybersécurité, pilotage financier, ratios, tableaux de bord
       et amélioration des processus internes.
     </div>
@@ -615,7 +697,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;max-width:1100px;margin:auto;">
     <div style="background:white;padding:30px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
-      <h3>🎓 Certifications internationales</h3>
+      <h3>Certifications internationales</h3>
       <p>
         Expertise inspirée des standards <strong>CESGA (ESG & finance durable)</strong>, <strong>ORM (Operational Risk Management)</strong>,
         <strong>PECB</strong>, <strong>Compliance Expert – FSMA</strong>,
@@ -624,7 +706,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div style="background:white;padding:30px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
-      <h3>🏦 Expérience bancaire & réglementaire</h3>
+      <h3>Expérience bancaire & réglementaire</h3>
       <p>
         Compréhension concrète des attentes des banques,
         partenaires financiers et autorités en Belgique.
@@ -632,7 +714,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div style="background:white;padding:30px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
-      <h3>📊 Approche orientée pilotage</h3>
+      <h3>Approche orientée pilotage</h3>
       <p>
         Pas de jargon inutile : des diagnostics conçus pour
         <strong>décider, prioriser et agir</strong>, avec une lecture claire par un consultant ou une consultante.
@@ -648,25 +730,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- TEXTE -->
     <div>
       <h2 style="font-size:2.4em;margin-bottom:20px;color:#0b1c2d;">
-        Du diagnostic à l’action opérationnelle
+        Notre méthode : travailler par sprints
       </h2>
 
       <p style="font-size:1.1em;line-height:1.7;margin-bottom:20px;">
-        Un diagnostic seul ne crée pas de valeur.
-        <strong>La valeur naît lorsque les constats sont traduits en décisions,
-        puis en actions mesurables.</strong>
+        Chaque sprint part d’un besoin précis : par exemple, mieux suivre les dossiers AML/KYC à revoir.
+        Nous définissons avec votre équipe ce qu’il faut mettre en place et comment vous l’utiliserez au quotidien.
       </p>
 
       <p style="font-size:1.05em;line-height:1.7;margin-bottom:25px;">
-        Nos services sont structurés autour de <strong>sprints d’accompagnement</strong>
-        (AML/KYC, ESG, Business Optimization) conçus pour :
+        Nous appliquons la même méthode en <strong>AML/KYC, durabilité et digitalisation</strong>.
+        Selon le besoin, le sprint aboutit à des livrables comme :
       </p>
 
       <ul style="line-height:1.9;margin-bottom:30px;">
-        <li>✔️ Corriger rapidement les écarts critiques identifiés</li>
-        <li>✔️ Mettre en place des éléments concrets et documentés</li>
-        <li>✔️ Produire des livrables exploitables (policies, plans, preuves)</li>
-        <li>✔️ Renforcer la crédibilité auprès des banques et partenaires</li>
+        <li>Un tableau de bord avec les indicateurs à suivre</li>
+        <li>Des grilles de contrôle et un suivi des écarts</li>
+        <li>Une politique interne ou des procédures adaptées à votre activité</li>
       </ul>
 
       <a href="services.html"
@@ -682,10 +762,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
            box-shadow:0 10px 26px rgba(108,92,231,0.35);
            transition:all 0.25s ease;
          "
-         onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 14px 36px rgba(108,92,231,0.45)'"
-         onmouseout="this.style.transform='none';this.style.boxShadow='0 10px 26px rgba(108,92,231,0.35)'"
+        
+        
       >
-        🚀 Découvrir nos services & sprints
+        Découvrir nos services & sprints
       </a>
     </div>
 
@@ -697,27 +777,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       box-shadow:0 12px 30px rgba(0,0,0,0.08);
     ">
       <h3 style="margin-bottom:20px;color:#0b1c2d;">
-        Notre méthode en 3 temps
+        Comment se déroule un sprint ?
       </h3>
 
       <div style="margin-bottom:18px;">
-        <strong>1️⃣ Diagnostic structuré</strong>
+        <strong>Cadrer</strong>
         <p style="margin:6px 0 0 0;font-size:0.95em;color:#555;">
-          Évaluation objective de votre situation réelle.
+          Choisir la priorité et définir ce que le sprint doit livrer.
         </p>
       </div>
 
       <div style="margin-bottom:18px;">
-        <strong>2️⃣ Lecture stratégique</strong>
+        <strong>Construire</strong>
         <p style="margin:6px 0 0 0;font-size:0.95em;color:#555;">
-          Identification des priorités et des leviers à impact rapide.
+          Développer les outils ou rédiger les procédures avec votre équipe.
         </p>
       </div>
 
       <div>
-        <strong>3️⃣ Sprint d’actions</strong>
+        <strong>Mettre en place</strong>
         <p style="margin:6px 0 0 0;font-size:0.95em;color:#555;">
-          Mise en œuvre concrète, mesurable et documentée.
+          Tester les livrables, ajuster ce qui coince et les transmettre à l’équipe.
         </p>
       </div>
     </div>
@@ -725,12 +805,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
-  <a href="diagnostics/esg.html" class="cta-button">🚀 Commencer l'auto-évaluation</a>
+  <a href="diagnostics/esg.html" class="cta-button">Commencer l'auto-évaluation</a>
 
 <a href="https://sprint-master.netlify.app"
    class="cta-button"
    style="background:linear-gradient(135deg,#001f3f,#003a70);">
-   🔐 Espace client
+   Espace client
 </a>
 </div>
 
@@ -756,7 +836,7 @@ style="
 
 
     <h2 style="font-size: 2.6em; margin-bottom: 20px;">
-      🎯 Passez du diagnostic à l’action
+      Passez du diagnostic à l’action
     </h2>
 
 
@@ -770,26 +850,23 @@ style="
     ">
 
       <div style="max-width: 220px;">
-        <div style="font-size: 2.2em;">📊</div>
-        <strong>Lecture de vos scores</strong>
+        <strong>Votre situation</strong>
         <p style="font-size: 0.95em; opacity: 0.9;">
           ESG, AML, digital, cyber, crédit
         </p>
       </div>
 
       <div style="max-width: 220px;">
-        <div style="font-size: 2.2em;">⚠️</div>
-        <strong>Points critiques</strong>
+        <strong>Votre priorité</strong>
         <p style="font-size: 0.95em; opacity: 0.9;">
           Risques et écarts prioritaires
         </p>
       </div>
 
       <div style="max-width: 220px;">
-        <div style="font-size: 2.2em;">🧭</div>
-        <strong>Plan d'actions</strong>
+        <strong>Un premier sprint</strong>
         <p style="font-size: 0.95em; opacity: 0.9;">
-          Actions concrètes et réalistes
+          Les outils ou procédures à mettre en place.
         </p>
       </div>
 
@@ -810,22 +887,22 @@ style="
      box-shadow: 0 10px 28px rgba(0,0,0,0.25);
      transition: all 0.25s ease;
    "
-   onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 14px 36px rgba(0,0,0,0.35)'"
-   onmouseout="this.style.transform='none';this.style.boxShadow='0 10px 28px rgba(0,0,0,0.25)'"
+  
+  
 >
-📅 Réserver mon entretien gratuit (30 min)
+Réserver mon entretien gratuit (30 min)
 </a>
 
     <p style="margin-top: 18px; font-size: 0.9em; opacity: 0.85;">
-      ✔ Sans engagement &nbsp; • &nbsp;
-      ✔ Échange confidentiel &nbsp; • &nbsp;
-      ✔ Créneaux limités
+      Sans engagement &nbsp; • &nbsp;
+      Échange confidentiel &nbsp; • &nbsp;
+      Créneaux limités
     </p>
 
   </div>
 </section>
 <section id="temoignages">
-  <h2>🎤 Ils témoignent</h2>
+  <h2>Ils témoignent</h2>
 
   <div class="testimonial-carousel">
     <div class="testimonial-slide active">
@@ -872,18 +949,18 @@ style="
 
   <div style="margin-top:35px; display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
     <a href="contact.html" class="cta-button">
-      💬 Contact & FAQ
+      Contact & FAQ
     </a>
 
     <a href="mailto:contact@masteryourmetrics.be"
        class="cta-button"
        style="background:linear-gradient(135deg,#28a745,#1e7e34);">
-      📩 Contact direct
+      Contact direct
     </a>
   </div>
 
   <p style="font-size:0.9em; color:#666; margin-top:22px;">
-    ✔ Réponse humaine &nbsp;•&nbsp; ✔ Sans engagement &nbsp;•&nbsp; ✔ Orientation concrète
+    Réponse humaine &nbsp;•&nbsp; Sans engagement &nbsp;•&nbsp; Orientation concrète
   </p>
 </section>
 
@@ -892,45 +969,6 @@ style="
     &copy; 2025 Master Your Metrics – Tous droits réservés
   </p>
 </footer>
-
-<a id="scrollCTA" href="diagnostics/esg.html">🚀 Faites le test</a>
-
-<script>
-  const scrollCTA = document.getElementById('scrollCTA');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 600) {
-      scrollCTA.style.display = 'block';
-    } else {
-      scrollCTA.style.display = 'none';
-    }
-  });
-
-  setTimeout(() => {
-    document.getElementById('test-popup').style.display = 'block';
-  }, 10000);
-
-  document.addEventListener('click', (e) => {
-    if (e.target.id === 'popup-close') {
-      document.getElementById('test-popup').style.display = 'none';
-    }
-  });
-</script>
-
-<div id="test-popup" class="test-popup">
-  <p>📊 Besoin d’un coup de pouce pour structurer votre démarche ?</p>
-  <a href="diagnostics/esg.html" class="popup-button">🚀 Lancer le diagnostic</a>
-  <span id="popup-close" class="popup-close">&times;</span>
-</div>
-<script>
-  const testimonials = document.querySelectorAll('.testimonial-slide');
-  let currentTestimonial = 0;
-
-  setInterval(() => {
-    testimonials[currentTestimonial].classList.remove('active');
-    currentTestimonial = (currentTestimonial + 1) % testimonials.length;
-    testimonials[currentTestimonial].classList.add('active');
-  }, 6000);
-</script>
 
 </body>
 </html>
