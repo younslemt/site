@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /espace-client/
+Sitemap: https://masteryourmetrics.be/sitemap.xml
