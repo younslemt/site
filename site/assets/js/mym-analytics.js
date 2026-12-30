@@ -9,10 +9,10 @@
   const excluded = /^\/(?:espace-client(?:\/|$)|diagnostics\/|synthese\.html$|evaluation-aml\.html$|nl\/aml-evaluatie\.html$|(?:nl\/)?(?:contact|cookies)\.html$)/.test(path);
   const nl = document.documentElement.lang.toLowerCase().startsWith('nl');
   const copy = nl ? {
-    heading: 'Uw privacykeuzes', text: 'Met uw toestemming gebruikt Master Your Metrics Google Analytics om websitebezoeken en klikken op contact- en demo-links te meten. Geen advertentiecookies. U kunt uw keuze altijd wijzigen.',
+    heading: 'Uw privacykeuzes', text: 'Met uw toestemming gebruikt Master Your Metrics Google Analytics om websitebezoeken en klikken op contact-, demo- en videolinks en de bedrijfsfiche te meten. Geen advertentiecookies. U kunt uw keuze altijd wijzigen.',
     settings: 'Cookie-instellingen', accept: 'Statistieken toestaan', decline: 'Weigeren', detail: 'Details over cookies'
   } : {
-    heading: 'Vos préférences de confidentialité', text: 'Avec votre accord, Master Your Metrics utilise Google Analytics pour mesurer les visites et les clics vers les contacts et démonstrations. Pas de cookies publicitaires. Vous pouvez modifier votre choix à tout moment.',
+    heading: 'Vos préférences de confidentialité', text: 'Avec votre accord, Master Your Metrics utilise Google Analytics pour mesurer les visites et les clics vers les contacts, démonstrations, vidéos et la fiche Google Business. Pas de cookies publicitaires. Vous pouvez modifier votre choix à tout moment.',
     settings: 'Préférences cookies', accept: 'Accepter les statistiques', decline: 'Refuser', detail: 'Détails sur les cookies'
   };
   let loaded = false;
@@ -101,6 +101,8 @@
       else if(u.origin===location.origin && /^\/(?:nl\/)?(?:contact|cookies)\.html$/.test(u.pathname))name='contact_click';
       else if(u.origin===location.origin && /^\/(?:evaluation-aml\.html|nl\/aml-evaluatie\.html|diagnostics\.html|nl\/diagnostiek\.html)$/.test(u.pathname))name='diagnostic_click';
       else if(u.protocol==='mailto:'&&u.pathname.toLowerCase()==='contact@masteryourmetrics.be')name='contact_email_click';
+      else if(u.hostname==='www.youtube.com'&&(u.pathname==='/watch'||u.pathname.startsWith('/channel/')))name='youtube_click';
+      else if(u.hostname==='maps.google.com'&&u.pathname==='/maps'&&u.searchParams.get('cid')==='2383708029462390261')name='google_business_click';
       if(name)window.gtag('event',name,{page_location:location.origin+path,language:nl?'nl':'fr'});
     });
   }
