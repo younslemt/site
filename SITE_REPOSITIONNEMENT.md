@@ -22,3 +22,9 @@ Confirmer les créneaux de l'agenda et la stratégie de domaine canonique (www �
 - Illustrations originales sur données fictives, parcours comptabilité → KYC → analyse → décision, neuf usages regroupés et périmètre à confirmer en démonstration ; aucune promesse de conformité ou disponibilité générale.
 - Présentation de MYM et de la méthode sprint, ressources institutionnelles/professionnelles, donnée sectorielle ITAA référencée. Pas de témoignages non attestés ni de données réelles.
 - Pages FR/NL et deux pages de rendez-vous revues, anciennes routes conservées. Pas de changement SaaS/Supabase.
+
+## Navigation multipage FR/NL
+
+- Accueil concis, pages dédiées aux obligations AML, plateforme, auto-évaluation, accompagnement, témoignages, ressources et démo ; menu mobile natif, navigation bilingue associée.
+- Témoignages de l’ancien site reproduits avec les initiales et la fonction, sans photos non vérifiées ; authenticité et autorisation confirmées par le propriétaire le 30 décembre. Traductions NL identifiées.
+- Accompagnement en Belgique, Paris et Luxembourg sans affirmation de bureaux physiques. Nom personnel du propriétaire absent des pages publiques ; données fictives conservées pour les visuels de produit.
