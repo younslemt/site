@@ -2,15 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.masteryourmetrics.be/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/demo.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/demo.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/contact.html</loc>
@@ -38,36 +42,47 @@
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/diagnostics/esg.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/diagnostics/aml.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/diagnostics/digital.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/diagnostics/credit.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/diagnostics/cybersecurite.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/obligations-aml.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/aml-verplichtingen.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/plateforme.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/platform.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/evaluation-aml.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/aml-evaluatie.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/accompagnement.html</loc>
@@ -83,9 +98,11 @@
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/ressources.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/bronnen.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/diagnostics.html</loc>
@@ -95,17 +112,29 @@
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/missions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/opdrachten.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/sprints.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/sprints.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.masteryourmetrics.be/nl/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://www.masteryourmetrics.be/conformite-aml-luxembourg.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.masteryourmetrics.be/nl/aml-luxemburg.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
