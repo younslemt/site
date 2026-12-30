@@ -28,3 +28,10 @@ Confirmer les créneaux de l'agenda et la stratégie de domaine canonique (www �
 - Accueil concis, pages dédiées aux obligations AML, plateforme, auto-évaluation, accompagnement, témoignages, ressources et démo ; menu mobile natif, navigation bilingue associée.
 - Témoignages de l’ancien site reproduits avec les initiales et la fonction, sans photos non vérifiées ; authenticité et autorisation confirmées par le propriétaire le 30 décembre. Traductions NL identifiées.
 - Accompagnement en Belgique, Paris et Luxembourg sans affirmation de bureaux physiques. Nom personnel du propriétaire absent des pages publiques ; données fictives conservées pour les visuels de produit.
+
+## Refonte UX et ergonomie
+
+- Vraie couverture commerciale plus compacte, navigation principale Accueil / Plateforme / Diagnostics / Missions / Sprints / Contact, menu mobile et pied de page cohérent. Témoignages et accompagnement géographique restent visibles.
+- Hubs dédiés FR/NL : diagnostics (cinq questionnaires historiques FR + auto-évaluation AML FR/NL), missions (cinq pôles et livrables), sprints (méthode et détail de chaque sprint), contact (calendrier existant, courriel prérempli sans envoi automatique ni collecte).
+- Les pages historiques des diagnostics et des sprints gardent leur fonctionnement et disposent d'une navigation de retour. Aucun changement de logique des questionnaires. L'image d'accompagnement existante est une illustration, non une photo de l'équipe.
+- Pages FR/NL, référencement canonique et sitemap vérifiés statiquement ; contrôle de navigation et visuel en aperçu avant publication.
