@@ -1,0 +1,33 @@
+/* Reintroduce the previous line chart and dossier list while keeping the clean light theme. */
+.restored-chart svg{height:94px;max-height:none;overflow:visible;margin-top:8px}
+.restored-chart{padding:10px 12px 9px;margin:12px 0}
+.restored-dossiers{border:1px solid #dfe7ed;border-radius:6px;padding:8px 11px;margin:0 0 12px;background:#fff;color:#40566a;font-size:12px}
+.restored-dossiers>strong{display:block;font-size:12px;font-weight:650;margin-bottom:3px}
+.restored-row{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #e8edf2;padding:6px 0}
+.restored-row span{min-width:0}
+.restored-row span b,.restored-row span small{display:block;line-height:1.3}
+.restored-row span b{color:#243c50;font-weight:650;font-size:11px}
+.restored-row span small{color:#697c8d;font-size:10px}
+.restored-row em{font-size:10px;font-style:normal;padding:3px 6px;border-radius:4px;line-height:1.25;white-space:nowrap;flex:none}
+.restored-row em.pending{background:#fbf1db;color:#805b20}
+.restored-row em.alert{background:#fbe9e9;color:#9c4040}
+.restored-row em.ok{background:#e5f1e9;color:#34674b}
+.ux-proof .proof-grid{grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr);gap:38px;max-width:980px}
+.ux-proof .proof-image{min-height:180px}.ux-proof .proof-image img{height:205px}
+.mym-reviews{background:#fff;text-align:center;scroll-margin-top:100px;border-bottom:1px solid #e5ebf0}
+.mym-reviews .review-intro{margin:0 auto 20px}
+.mym-reviews .review-intro .eyebrow{margin-bottom:8px}
+.mym-reviews .review-intro h2{margin-bottom:0}
+.mym-review-carousel{max-width:760px;margin:auto}
+.mym-review-slides{min-height:194px;display:grid;align-items:stretch}
+.mym-review-slides .review-card{padding:18px 32px;text-align:center;display:flex;align-items:center;min-height:194px;justify-content:center;gap:8px;margin:0}
+.mym-review-slides .review-card[hidden],.mym-review-controls[hidden]{display:none!important}
+.mym-review-slides .review-card blockquote{font-size:17px;margin:0;line-height:1.55;color:#40566a}
+.mym-review-slides .review-card .review-person{margin:4px 0 0;text-align:left}
+.mym-review-slides .review-card .review-mark{font-size:38px;line-height:.7;margin:5px 0 0}
+.mym-review-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px auto 0}
+.mym-review-controls button{border:1px solid #cfdae4;border-radius:5px;color:#245a82;background:#fff;cursor:pointer;min-width:36px;min-height:36px;font:600 16px "Segoe UI",Arial,sans-serif}
+.mym-review-controls .review-pause{font-size:12px;padding:0 12px}
+.mym-review-controls .review-counter{font-size:12px;color:#66798c}
+.mym-review-controls button:hover,.mym-review-controls button:focus-visible{background:#edf4fa;outline:2px solid #aac5da;outline-offset:1px}
+@media(max-width:760px){.ux-proof .proof-grid{grid-template-columns:1fr;gap:16px}.ux-proof .proof-image img{height:170px}.restored-chart svg{height:77px}.restored-dossiers{padding:5px 9px}.mym-review-slides,.mym-review-slides .review-card{min-height:224px}.mym-review-slides .review-card{padding:15px 20px}.mym-review-slides .review-card blockquote{font-size:15px}}

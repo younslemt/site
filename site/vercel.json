@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/temoignages.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/getuigenissen.html",
+      "destination": "/nl/",
+      "permanent": true
+    }
+  ]
+}
