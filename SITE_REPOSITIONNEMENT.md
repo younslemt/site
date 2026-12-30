@@ -14,3 +14,11 @@ Nouvelles pages d'accueil et de demande de démo complètes FR/NL, bascule réci
 
 ## Vérifications avant publication
 Confirmer les créneaux de l'agenda et la stratégie de domaine canonique (www ↔ non-www), valider les statuts des fonctionnalités avec le chantier SaaS, vérifier sur téléphone et ordinateur, et approuver la PR avant fusion sur main. La PR n'autorise pas de déploiement production.
+
+## Révision commerciale du 30 décembre 2026
+
+- Accroche FR/NL centrée sur la préparation à un contrôle AML, date d'application générale AMLR (10 juillet 2027) et obligations en vigueur. Sources CTIF, ITAA, EUR-Lex.
+- Auto-évaluation indicative de cinq points côté navigateur, sans collecte ni envoi de réponses ; accès au rendez-vous et au mail existants.
+- Illustrations originales sur données fictives, parcours comptabilité → KYC → analyse → décision, neuf usages regroupés et périmètre à confirmer en démonstration ; aucune promesse de conformité ou disponibilité générale.
+- Présentation de MYM et de la méthode sprint, ressources institutionnelles/professionnelles, donnée sectorielle ITAA référencée. Pas de témoignages non attestés ni de données réelles.
+- Pages FR/NL et deux pages de rendez-vous revues, anciennes routes conservées. Pas de changement SaaS/Supabase.
